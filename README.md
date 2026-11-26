@@ -27,10 +27,9 @@ The challenge is to develop an agent that can efficiently retrieve and synthesiz
 
 ## PROGRAM:
 ```
-NAME: Prathik T S
-Reg.No: 212224240117
-```
-```
+NAME: Nithyaa Shree T
+Reg.No: 212225220069
+
 from helper import get_openai_api_key
 OPENAI_API_KEY = get_openai_api_key()
 import nest_asyncio
